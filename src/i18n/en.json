@@ -1,0 +1,16 @@
+{
+  "title": "Elevator MVP",
+  "floors": "Floors",
+  "current": "Current",
+  "next": "Next",
+  "state": "State",
+  "dir": "Dir",
+  "queue": "Queue",
+  "idle": "Idle",
+  "open": "Doors open",
+  "up": "▲ Up",
+  "down": "▼ Down",
+  "waiting": "Waiting",
+  "call_to_floor": "Call elevator to floor {{n}}",
+  "language": "Language"
+}

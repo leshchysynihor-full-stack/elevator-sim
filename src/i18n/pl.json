@@ -1,0 +1,16 @@
+{
+  "title": "Symulator windy",
+  "floors": "Piętra",
+  "current": "Bieżące",
+  "next": "Następne",
+  "state": "Stan",
+  "dir": "Kier.",
+  "queue": "Kolejka",
+  "idle": "Bez ruchu",
+  "open": "Drzwi otwarte",
+  "up": "▲ W górę",
+  "down": "▼ W dół",
+  "waiting": "Oczekiwanie",
+  "call_to_floor": "Wezwij windę na piętro {{n}}",
+  "language": "Język"
+}
